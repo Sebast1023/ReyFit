@@ -1,4 +1,4 @@
-const CACHE_NAME = 'reyfit-v5';
+const CACHE_NAME = 'reyfit-v6';
 const urlsToCache = [
   './',
   './index.html',
